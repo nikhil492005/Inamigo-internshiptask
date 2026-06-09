@@ -1,0 +1,6 @@
+{
+  "name": "InAmigos Foundation",
+  "description": "An awareness and NGO campaign webpage for InAmigos Foundation, spreading awareness about its projects in Education, Hunger Eradication, Environment, Animal Welfare, and Women Empowerment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
